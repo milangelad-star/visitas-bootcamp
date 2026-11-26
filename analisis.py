@@ -1,5 +1,5 @@
 """KPI de ejemplo para las prácticas de Git y GitHub.
-
+#Editado por MD
 Solo usa módulos de la librería estándar de Python.
 """
 
